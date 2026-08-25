@@ -8,7 +8,9 @@
   Gradle
 ```gradle
 	dependencies {
-	        implementation 'com.github.distantplace-z:screenshotwatermark:v1.0'
+	        implementation('com.github.distantplace-z:screenshotwatermark:v1.0') {
+	            exclude group: 'com.blankj', module: 'bus'
+	        }
 	}
 ```
 项目Gradle：
